@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+
+   @keyframes slideText {
+    0%, 20% {
+      content: "PAKISTAN FASTEST AND MOST RELIABLE INTERNET";
+    }
+    21%, 80% {
+      content: "PAY THREE MONTHS ADVANCE AND UPGRADE YOUR SPEED";
+    }
+    41%, 60% {
+      content: "EXPERIENCE THE FREEDOM #100MBS FOR ALL";
+    }
+    61%, 80% {
+      content: "FREE TRANSWORLD TO TRANSWORLD CALLS";
+    }
+    81%, 100% {
+      content: "THANK YOU FOR CHOOSING TRANSFORM";
+    }
+  }
+
+  .heading-rotate::after {
+    content: "";
+    animation: slideText 10s infinite steps(1);
+    animation-delay: initial;
+    white-space: nowrap;
+  }
